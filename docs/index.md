@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador — Aptología (1319 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1320 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1178,6 +1178,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Quito (Ecuador) vs Salvaterra de Magos (Portugal): Salvaterra de Magos (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-salvaterra-de-magos-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-salvaterra-de-magos-pt>
 - [Venta en Quito (Ecuador) vs Samambaia (Brasil): Quito (Ecuador) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-samambaia-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-samambaia-br>
 - [Venta en Quito (Ecuador) vs San Bernardo (Argentina): Quito (Ecuador) es 3,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-san-bernardo-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-san-bernardo-ar>
+- [Venta en Quito (Ecuador) vs San Carlos de Bariloche (Argentina): San Carlos de Bariloche (Argentina) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-san-carlos-de-bariloche-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-san-carlos-de-bariloche-ar>
 - [Venta en Quito (Ecuador) vs San Clemente (Argentina): Quito (Ecuador) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-san-clemente-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-san-clemente-ar>
 - [Venta en Quito (Ecuador) vs San Fernando (Argentina): Quito (Ecuador) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-san-fernando-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-san-fernando-ar>
 - [Venta en Quito (Ecuador) vs San Javier (Argentina): Quito (Ecuador) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-san-javier-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-san-javier-ar>
