@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador — Aptología (1316 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1318 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -951,6 +951,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Guayaquil (Ecuador) vs Luque (Paraguay): Guayaquil (Ecuador) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-luque-py.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-luque-py>
 - [Venta en Guayaquil (Ecuador) vs Lyon (Francia): Lyon (Francia) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-lyon-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-lyon-fr>
 - [Venta en Guayaquil (Ecuador) vs Maia (Portugal): Maia (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-maia-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-maia-pt>
+- [Venta en Guayaquil (Ecuador) vs Maipú (Argentina): Guayaquil (Ecuador) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-maipu-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-maipu-ar>
 - [Venta en Guayaquil (Ecuador) vs Maldonado (Uruguay): Guayaquil (Ecuador) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-maldonado-uy.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-maldonado-uy>
 - [Venta en Guayaquil (Ecuador) vs Malvinas Argentinas (Argentina): Guayaquil (Ecuador) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-malvinas-argentinas-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-malvinas-argentinas-ar>
 - [Venta en Guayaquil (Ecuador) vs Maple Ridge (Canadá): Maple Ridge (Canadá) es 3,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-maple-ridge-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-maple-ridge-ca>
@@ -1198,6 +1199,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Quito (Ecuador) vs Santiago (República Dominicana): Santiago (República Dominicana) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-santiago-do.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-santiago-do>
 - [Venta en Quito (Ecuador) vs Santiago do Cacém (Portugal): Santiago do Cacém (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-santiago-do-cacem-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-santiago-do-cacem-pt>
 - [Venta en Quito (Ecuador) vs Santo André (Brasil): Quito (Ecuador) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-santo-andre-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-santo-andre-br>
+- [Venta en Quito (Ecuador) vs Santo Tirso (Portugal): Santo Tirso (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-santo-tirso-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-santo-tirso-pt>
 - [Venta en Quito (Ecuador) vs Santos (Brasil): Quito (Ecuador) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-santos-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-santos-br>
 - [Venta en Quito (Ecuador) vs Sapucaia do Sul (Brasil): Quito (Ecuador) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-sapucaia-do-sul-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-sapucaia-do-sul-br>
 - [Venta en Quito (Ecuador) vs Saskatoon (Canadá): Saskatoon (Canadá) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-saskatoon-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-saskatoon-ca>
