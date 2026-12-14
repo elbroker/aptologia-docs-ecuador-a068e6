@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador — Aptología (1318 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1319 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -867,6 +867,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Cuenca (Ecuador) vs West Vancouver (Canadá): West Vancouver (Canadá) es 13,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-west-vancouver-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-west-vancouver-ca>
 - [Venta en Cuenca (Ecuador) vs Yerba Buena (Argentina): Yerba Buena (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-yerba-buena-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-yerba-buena-ar>
 - [Venta en Cuenca (Ecuador) vs Zapallar (Chile): Zapallar (Chile) es 4,9 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-zapallar-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-zapallar-cl>
+- [Venta en Cuenca (Ecuador) vs Zapopan (México): Zapopan (México) es 2,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-zapopan-mx) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-zapopan-mx>
 - [Venta en Cuenca (Ecuador) vs Zaragoza (España): Zaragoza (España) es 1,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-zaragoza-es) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-zaragoza-es>
 - [Venta en Cuenca (Ecuador) vs Évora (Portugal): Évora (Portugal) es 2,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-evora-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-evora-pt>
 - [Venta en Cuenca (Ecuador) vs Ílhavo (Portugal): Ílhavo (Portugal) es 2,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-ilhavo-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-ilhavo-pt>
