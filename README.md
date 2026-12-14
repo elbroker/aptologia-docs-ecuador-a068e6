@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador — Aptología (1315 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1316 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -951,6 +951,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Guayaquil (Ecuador) vs Luque (Paraguay): Guayaquil (Ecuador) es 2,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-luque-py) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-luque-py>
 - [Venta en Guayaquil (Ecuador) vs Lyon (Francia): Lyon (Francia) es 1,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-lyon-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-lyon-fr>
 - [Venta en Guayaquil (Ecuador) vs Maia (Portugal): Maia (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-maia-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-maia-pt>
+- [Venta en Guayaquil (Ecuador) vs Maldonado (Uruguay): Guayaquil (Ecuador) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-maldonado-uy) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-maldonado-uy>
 - [Venta en Guayaquil (Ecuador) vs Malvinas Argentinas (Argentina): Guayaquil (Ecuador) es 1,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-malvinas-argentinas-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-malvinas-argentinas-ar>
 - [Venta en Guayaquil (Ecuador) vs Maple Ridge (Canadá): Maple Ridge (Canadá) es 3,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-maple-ridge-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-maple-ridge-ca>
 - [Venta en Guayaquil (Ecuador) vs Mar de Ajo (Argentina): Guayaquil (Ecuador) es 4,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-mar-de-ajo-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-mar-de-ajo-ar>
