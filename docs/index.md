@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador — Aptología (1330 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1331 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -724,6 +724,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Cuenca (Ecuador) vs Mission (Canadá): Mission (Canadá) es 3,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-mission-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-mission-ca>
 - [Venta en Cuenca (Ecuador) vs Montauban (Francia): Montauban (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-montauban-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-montauban-fr>
 - [Venta en Cuenca (Ecuador) vs Monterrey (México): Monterrey (México) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-monterrey-mx.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-monterrey-mx>
+- [Venta en Cuenca (Ecuador) vs Montpellier (Francia): Montpellier (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-montpellier-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-montpellier-fr>
 - [Venta en Cuenca (Ecuador) vs Morón (Argentina): Cuenca (Ecuador) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-moron-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-moron-ar>
 - [Venta en Cuenca (Ecuador) vs Málaga (España): Málaga (España) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-malaga-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-malaga-es>
 - [Venta en Cuenca (Ecuador) vs Mérignac (Francia): Mérignac (Francia) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-merignac-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-merignac-fr>
