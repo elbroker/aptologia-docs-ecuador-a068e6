@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador — Aptología (1331 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1333 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -680,6 +680,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Cuenca (Ecuador) vs La Roche-sur-Yon (Francia): La Roche-sur-Yon (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-la-roche-sur-yon-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-la-roche-sur-yon-fr>
 - [Venta en Cuenca (Ecuador) vs La Rochelle (Francia): La Rochelle (Francia) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-la-rochelle-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-la-rochelle-fr>
 - [Venta en Cuenca (Ecuador) vs La Seyne-sur-Mer (Francia): La Seyne-sur-Mer (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-la-seyne-sur-mer-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-la-seyne-sur-mer-fr>
+- [Venta en Cuenca (Ecuador) vs Lagoa (Algarve) (Portugal): Lagoa (Algarve) (Portugal) es 3,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-lagoa-algarve-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-lagoa-algarve-pt>
 - [Venta en Cuenca (Ecuador) vs Lagoa Santa (Brasil): Cuenca (Ecuador) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-lagoa-santa-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-lagoa-santa-br>
 - [Venta en Cuenca (Ecuador) vs Lagos (Portugal): Lagos (Portugal) es 5,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-lagos-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-lagos-pt>
 - [Venta en Cuenca (Ecuador) vs Lambaré (Paraguay): Cuenca (Ecuador) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-lambare-py.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-lambare-py>
@@ -1113,6 +1114,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Guayaquil (Ecuador) vs Vicente López (Argentina): Guayaquil (Ecuador) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-vicente-lopez-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-vicente-lopez-ar>
 - [Venta en Guayaquil (Ecuador) vs Vicente Pires (Brasil): Vicente Pires (Brasil) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-vicente-pires-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-vicente-pires-br>
 - [Venta en Guayaquil (Ecuador) vs Victoria (Canadá): Victoria (Canadá) es 2,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-victoria-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-victoria-ca>
+- [Venta en Guayaquil (Ecuador) vs Vieira do Minho (Portugal): Vieira do Minho (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-vieira-do-minho-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-vieira-do-minho-pt>
 - [Venta en Guayaquil (Ecuador) vs Vigo (España): Vigo (España) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-vigo-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-vigo-es>
 - [Venta en Guayaquil (Ecuador) vs Vila Franca de Xira (Portugal): Vila Franca de Xira (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-vila-franca-de-xira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-vila-franca-de-xira-pt>
 - [Venta en Guayaquil (Ecuador) vs Vila Nova de Cerveira (Portugal): Vila Nova de Cerveira (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-vila-nova-de-cerveira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-vila-nova-de-cerveira-pt>
