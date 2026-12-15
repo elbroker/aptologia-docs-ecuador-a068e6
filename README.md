@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador — Aptología (1322 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1323 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1234,6 +1234,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Quito (Ecuador) vs Tigre (Argentina): Tigre (Argentina) es 2,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-quito-ec-vs-tigre-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-tigre-ar>
 - [Venta en Quito (Ecuador) vs Tlajomulco de Zúñiga (México): Tlajomulco de Zúñiga (México) es 2,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-quito-ec-vs-tlajomulco-de-zuniga-mx) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-tlajomulco-de-zuniga-mx>
 - [Venta en Quito (Ecuador) vs Torres Novas (Portugal): Torres Novas (Portugal) es 1,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-quito-ec-vs-torres-novas-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-torres-novas-pt>
+- [Venta en Quito (Ecuador) vs Torres Vedras (Portugal): Torres Vedras (Portugal) es 3,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-quito-ec-vs-torres-vedras-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-torres-vedras-pt>
 - [Venta en Quito (Ecuador) vs Toulon (Francia): Toulon (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-quito-ec-vs-toulon-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-toulon-fr>
 - [Venta en Quito (Ecuador) vs Toulouse (Francia): Toulouse (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-quito-ec-vs-toulouse-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-toulouse-fr>
 - [Venta en Quito (Ecuador) vs Tres de Febrero (Argentina): Quito (Ecuador) es 2,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-quito-ec-vs-tres-de-febrero-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-tres-de-febrero-ar>
