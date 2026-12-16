@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador — Aptología (1935 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1936 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1410,6 +1410,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Guayaquil (Ecuador) vs São José (Brasil): Guayaquil (Ecuador) es 1,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-sao-jose-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-sao-jose-br>
 - [Venta en Guayaquil (Ecuador) vs São João Del Rei (Brasil): Guayaquil (Ecuador) es 3,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-sao-joao-del-rei-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-sao-joao-del-rei-br>
 - [Venta en Guayaquil (Ecuador) vs São Leopoldo (Brasil): Guayaquil (Ecuador) es 2,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-sao-leopoldo-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-sao-leopoldo-br>
+- [Venta en Guayaquil (Ecuador) vs São Paulo (Brasil): Guayaquil (Ecuador) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-sao-paulo-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-sao-paulo-br>
 - [Venta en Guayaquil (Ecuador) vs São Vicente (Brasil): Guayaquil (Ecuador) es 3,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-sao-vicente-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-sao-vicente-br>
 - [Venta en Guayaquil (Ecuador) vs Taguatinga (Brasil): Guayaquil (Ecuador) es 1,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-taguatinga-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-taguatinga-br>
 - [Venta en Guayaquil (Ecuador) vs Talca (Chile): Guayaquil (Ecuador) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-guayaquil-ec-vs-talca-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-talca-cl>
