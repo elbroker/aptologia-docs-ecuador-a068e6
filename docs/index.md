@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia — Aptología (1933 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1935 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -939,6 +939,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Cuenca (Ecuador) vs Fortaleza (Brasil): Cuenca (Ecuador) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-fortaleza-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-fortaleza-br>
 - [Venta en Cuenca (Ecuador) vs Fréjus (Francia): Fréjus (Francia) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-frejus-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-frejus-fr>
 - [Venta en Cuenca (Ecuador) vs Funchal (Portugal): Funchal (Portugal) es 4,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-funchal-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-funchal-pt>
+- [Venta en Cuenca (Ecuador) vs Fundão (Portugal): Cuenca (Ecuador) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-fundao-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-fundao-pt>
 - [Venta en Cuenca (Ecuador) vs Funes (Argentina): Funes (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-funes-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-funes-ar>
 - [Venta en Cuenca (Ecuador) vs General Roca (Argentina): Cuenca (Ecuador) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-general-roca-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-general-roca-ar>
 - [Venta en Cuenca (Ecuador) vs General Rodríguez (Argentina): General Rodríguez (Argentina) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-cuenca-ec-vs-general-rodriguez-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-general-rodriguez-ar>
@@ -1772,6 +1773,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Quito (Ecuador) vs Torres Vedras (Portugal): Torres Vedras (Portugal) es 3,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-torres-vedras-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-torres-vedras-pt>
 - [Venta en Quito (Ecuador) vs Toulon (Francia): Toulon (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-toulon-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-toulon-fr>
 - [Venta en Quito (Ecuador) vs Toulouse (Francia): Toulouse (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-toulouse-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-toulouse-fr>
+- [Venta en Quito (Ecuador) vs Tours (Francia): Tours (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-tours-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-tours-fr>
 - [Venta en Quito (Ecuador) vs Tres de Febrero (Argentina): Quito (Ecuador) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-tres-de-febrero-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-tres-de-febrero-ar>
 - [Venta en Quito (Ecuador) vs Trofa (Portugal): Trofa (Portugal) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-trofa-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-trofa-pt>
 - [Venta en Quito (Ecuador) vs Troyes (Francia): Quito (Ecuador) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-quito-ec-vs-troyes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quito-ec-vs-troyes-fr>
