@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador — Aptología (1952 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1953 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1065,6 +1065,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Cuenca (Ecuador) vs Porto Alegre (Brasil): Cuenca (Ecuador) es 1,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-porto-alegre-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-porto-alegre-br>
 - [Venta en Cuenca (Ecuador) vs Posadas (Argentina): Cuenca (Ecuador) es 1,4 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-posadas-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-posadas-ar>
 - [Venta en Cuenca (Ecuador) vs Pouso Alegre (Brasil): Cuenca (Ecuador) es 1,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-pouso-alegre-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-pouso-alegre-br>
+- [Venta en Cuenca (Ecuador) vs Prince George (Canadá): Prince George (Canadá) es 1,9 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-prince-george-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-prince-george-ca>
 - [Venta en Cuenca (Ecuador) vs Pucón (Chile): Pucón (Chile) es 1,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-pucon-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-pucon-cl>
 - [Venta en Cuenca (Ecuador) vs Puerto Montt (Chile): Cuenca (Ecuador) es 1,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-puerto-montt-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-puerto-montt-cl>
 - [Venta en Cuenca (Ecuador) vs Puerto Varas (Chile): Puerto Varas (Chile) es 1,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-ecuador-a068e6.readthedocs.io/es/latest/comparar-venta-cuenca-ec-vs-puerto-varas-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-puerto-varas-cl>
