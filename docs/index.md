@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador — Aptología (1950 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1951 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1394,6 +1394,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Guayaquil (Ecuador) vs San Miguel (Argentina): Guayaquil (Ecuador) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-san-miguel-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-san-miguel-ar>
 - [Venta en Guayaquil (Ecuador) vs San Pedro Tlaquepaque (México): Guayaquil (Ecuador) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-san-pedro-tlaquepaque-mx.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-san-pedro-tlaquepaque-mx>
 - [Venta en Guayaquil (Ecuador) vs San Rafael (Argentina): Guayaquil (Ecuador) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-san-rafael-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-san-rafael-ar>
+- [Venta en Guayaquil (Ecuador) vs San Vicente (Argentina): San Vicente (Argentina) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-san-vicente-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-san-vicente-ar>
 - [Venta en Guayaquil (Ecuador) vs Santa Cruz (Portugal): Santa Cruz (Portugal) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-santa-cruz-de-la-sierra-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-santa-cruz-de-la-sierra-pt>
 - [Venta en Guayaquil (Ecuador) vs Santa Fe capital (Argentina): Guayaquil (Ecuador) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-santa-fe-capital-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-santa-fe-capital-ar>
 - [Venta en Guayaquil (Ecuador) vs Santa Rosa (Brasil): Guayaquil (Ecuador) es 3,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-santa-rosa-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-santa-rosa-br>
