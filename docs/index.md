@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador — Aptología (1951 estudios)
+# Estudios de vivienda: Ecuador — Aptología (1952 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1384,6 +1384,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Guayaquil (Ecuador) vs Salamanca (España): Salamanca (España) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-salamanca-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-salamanca-es>
 - [Venta en Guayaquil (Ecuador) vs Salvaterra de Magos (Portugal): Salvaterra de Magos (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-salvaterra-de-magos-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-salvaterra-de-magos-pt>
 - [Venta en Guayaquil (Ecuador) vs Samambaia (Brasil): Guayaquil (Ecuador) es 3,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-samambaia-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-samambaia-br>
+- [Venta en Guayaquil (Ecuador) vs San Alberto (Argentina): Guayaquil (Ecuador) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-san-alberto-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-san-alberto-ar>
 - [Venta en Guayaquil (Ecuador) vs San Carlos de Bariloche (Argentina): Guayaquil (Ecuador) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-san-carlos-de-bariloche-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-san-carlos-de-bariloche-ar>
 - [Venta en Guayaquil (Ecuador) vs San Isidro (Argentina): San Isidro (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-san-isidro-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-san-isidro-ar>
 - [Venta en Guayaquil (Ecuador) vs San Javier (Argentina): Guayaquil (Ecuador) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-guayaquil-ec-vs-san-javier-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-guayaquil-ec-vs-san-javier-ar>
